@@ -1,7 +1,7 @@
 {
   "name": "pdf-web-sdk-example-nextjs",
-  "description": "Next.js (App Router) example for the Kernstra PDF Web SDK: view, annotate, edit and fill PDFs in the browser.",
-  "keywords": ["pdf", "pdf-viewer", "pdf-editor", "pdf-sdk", "pdf-annotation", "pdf-forms", "kernstra", "nextjs", "react", "ssr", "typescript"],
+  "description": "Next.js PDF viewer and editor example (App Router). View, edit text, annotate, fill in forms and sign PDFs in the browser with the Kernstra PDF Web SDK (@kernstra/pdf-web-sdk). Built with Next.js 16, React 19 and TypeScript; the viewer loads on the client only and documents never leave the browser.",
+  "keywords": ["pdf", "pdf-viewer", "pdf-editor", "pdf-sdk", "pdf-annotation", "pdf-forms", "pdf-signature", "pdf-document", "form-filling", "kernstra", "typescript", "example", "nextjs", "react", "react-pdf-viewer", "nextjs-pdf", "pdf-viewer-react", "ssr", "javascript"],
   "homepage": "https://kernstra.com/web-sdk",
   "repository": { "type": "git", "url": "git+https://github.com/kernstra/pdf-web-sdk-example-nextjs.git" },
   "bugs": { "url": "https://github.com/kernstra/pdf-web-sdk-example-nextjs/issues", "email": "support@kernstra.com" },
